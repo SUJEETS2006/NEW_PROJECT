@@ -1,0 +1,110 @@
+.nav{
+    font-size: 20px;
+    color: rgb(48, 50, 50);
+    font-family: sans-serif;
+    display: flex;
+    font-weight: 20px;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    column-gap: 150px;
+    word-spacing: 30px;;
+    padding: 0;
+    margin: 10px;}
+
+.a:hover{
+    color: aliceblue;
+}
+
+.b:hover{
+    color: aliceblue;
+}
+.c:hover{
+    color: aliceblue;
+}
+.d:hover{
+    color: aliceblue;
+}
+.e:hover{
+    color: aliceblue;
+}
+.bi{
+    width: 50px;
+    height: 30px;
+}
+.bi:hover{
+    color: aliceblue;
+}
+
+.btn{
+    padding: 5px;
+    border-radius: 15px;
+    width: 80px;
+    justify-items: center;
+    align-content:center;
+    
+}
+.btn:hover{
+    
+}
+body{
+    background: url(white-cloud-blue-sky.jpeg);
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+h1{
+    color: rgb(64, 64, 131);
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin:  150px 0 0 0;
+    padding: 0 350px 0 0;
+    display: flex;
+    justify-content:end;
+    
+
+}
+h2{
+    font-size: 20px;
+    margin:  0 0 0 0;
+    padding: 0 200px 0 0;
+    display: flex;
+    overflow: hidden;
+    justify-content: end;
+    align-items:center;
+
+}
+.img{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    overflow: hidden;
+    object-fit: cover;
+    transition: 0.5 ease;
+    padding: 20px 0 0 0;
+    align-items: center;
+    float: left;
+    border: 10px solid rgb(5, 54, 102);
+    border-radius: 100%;
+}
+.img:hover{
+   transform: scale(1.1);
+
+}
+.follow{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin: 150px 0 0 690px;
+    column-gap: 90px;
+}
+.bi-youtube:hover{
+    color: red;
+}
+.bi-instagram:hover{
+    color:rgb(176, 10, 168);
+}
+.bi-linkedin:hover{
+    color:rgb(6, 80, 158);
+}
+.bi-telegram:hover{
+    color:rgb(74, 126, 198);
+}
